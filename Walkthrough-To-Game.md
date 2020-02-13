@@ -1,5 +1,5 @@
 # Walkthrough To Game   
-Note: This will not cover any of the small things that are just for fun. This is only for how to beat the game quickly as possible.
+Note: This will not cover any of the small things that are just for fun. This is only for how to beat the game as quickly as possible.
 
 ### You start in an old bunker. You have to get to the fuse from the robot to fix the fuse box.
 1. You need to go to the side room and turn on the light switch. Then get the wrench from the room.
