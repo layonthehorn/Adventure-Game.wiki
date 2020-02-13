@@ -19,4 +19,4 @@ Thank you!
 - end: Exit game and will ask to save or not.    
 
 ## Walkthrough
-- TODO, make a walkthrough
+- WIP [Walkthrough Page](https://github.com/layonthehorn/Adventure-Game/wiki/Walkthrough-To-Game)
