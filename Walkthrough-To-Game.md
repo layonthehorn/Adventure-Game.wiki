@@ -14,5 +14,13 @@ Note: This will not cover any of the small things that are just for fun. This is
 4. get keys and return to the plaza
 5. use keys on the gate.
 
+### Getting fur sample
+1. Get meat from small den go upstairs
+2. Get drugs from bathroom and combine with meat
+3. Go to animal den and drop drugged meat
+4. Leave room and go somewhere else
+5. Return to room after message tells you to
+6. Look at animal and then get fur sample
+
 ### WIP!
-1. ?
+1. 
