@@ -3,6 +3,9 @@
 ## About
 This is an adventure game built with python. It will be slowly expanded to allow many types of puzzles and challenges for the player. Right now it is only partially built and only the first two rooms are fully done. Please let me know about any errors you find within it.    
 
+### Credits
+- Thanks to my friend DisposedTalent for the room descriptions and help with ideas.
+
 Thank you!
 ### Story
 You are a young lion named Vern. You wake up in a strange place and have to find your way out. Can you find your friends again?
