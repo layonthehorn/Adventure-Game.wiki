@@ -7,5 +7,12 @@ Note: This will not cover any of the small things that are just for fun. This is
 3. Now you can get the fuse and use it on the fuse box.
 4. Now operate the door and you can leave the bunker.    
 
+### Getting upstairs
+1. Look at the car to find the battery and pick it up
+2. Go to the west wing and then to the toy shop
+3. use battery on crane then operate the crane
+4. get keys and return to the plaza
+5. use keys on the gate.
+
 ### WIP!
-1. 
+1. ?
