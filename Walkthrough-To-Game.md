@@ -22,5 +22,21 @@ Note: This will not cover any of the small things that are just for fun. This is
 5. Return to room after message tells you to
 6. Look at animal and then get fur sample
 
-### WIP!
-1. 
+### Getting to basement
+1. Go to west wing and use fur sample on kiosk
+2. Go into cememetery and get rope
+3. Go into pet shop and use rope on machine
+4. Get the brush from shop
+5. Go to shoe store and open elevator
+6. Use long rope on elevator
+
+### Accessing Generator Room
+1. Either use a soda from the west wing or the password from the bathroom on the door
+2. Go into generator room and look at spec sheet. You need four fuses
+
+### Powering Generator Up
+1. Get shovel from basement entry room.
+2. Go to cemetetery and use shovel on grave to get a fuse
+3. Go to the side room in the bunker and use brush on self
+4. Operate the safe to get another fuse.
+4. WIP
