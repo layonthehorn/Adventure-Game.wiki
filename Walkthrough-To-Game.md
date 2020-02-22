@@ -35,8 +35,15 @@ Note: This will not cover any of the small things that are just for fun. This is
 2. Go into generator room and look at spec sheet. You need four fuses
 
 ### Powering Generator Up
+#### Getting Gold Fuse
 1. Get shovel from basement entry room.
-2. Go to cemetetery and use shovel on grave to get a fuse
-3. Go to the side room in the bunker and use brush on self
-4. Operate the safe to get another fuse.
-4. WIP
+2. Go to cemetery and use shovel on grave to get a fuse
+#### Getting Green Fuse
+1. Go to the side room in the bunker and use brush on self
+2. Operate the safe to get another fuse.
+#### Getting Red Fuse
+1. Get a soldering iron from generator room, soldering wire from the toy shop and a capacitor from the fridge in the pet shop.
+2. Use these items on the workbench in the small animal den.
+3. Operate the workbench to get a circuit board.
+4. Use circuit board on locker in toy shop to get fuse
+#### Getting Blue Fuse
