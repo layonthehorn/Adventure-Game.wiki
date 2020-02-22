@@ -24,7 +24,7 @@ Note: This will not cover any of the small things that are just for fun. This is
 
 ### Getting to basement
 1. Go to west wing and use fur sample on kiosk
-2. Go into cememetery and get rope
+2. Go into cemetery and get rope
 3. Go into pet shop and use rope on machine
 4. Get the brush from shop
 5. Go to shoe store and open elevator
@@ -47,3 +47,4 @@ Note: This will not cover any of the small things that are just for fun. This is
 3. Operate the workbench to get a circuit board.
 4. Use circuit board on locker in toy shop to get fuse
 #### Getting Blue Fuse
+1. WIP
