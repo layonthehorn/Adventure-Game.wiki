@@ -21,6 +21,7 @@ You are a young lion named Vern. You wake up in a strange place and have to find
 - use {item} With/on {item}: how you use things with other things.
 - go {location}: How you change rooms.
 - save: How you save your game.
+- hint: Gives you a hint towards finishing the game.
 - end: Exit game and will ask to save or not.    
 
 ## Walkthrough
