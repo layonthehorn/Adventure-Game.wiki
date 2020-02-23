@@ -54,4 +54,5 @@ Note: This will not cover any of the small things that are just for fun. This is
 #### Using Fuses
 1. Go to basement generator room and use all four fuses on the generator.
 2. Operate generator to start it.
-3. go to main plaza and exit to win.
+### Getting Out
+1. go to main plaza and exit to win.
