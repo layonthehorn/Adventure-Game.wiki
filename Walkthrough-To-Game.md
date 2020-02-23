@@ -56,3 +56,6 @@ Note: This will not cover any of the small things that are just for fun. This is
 2. Operate generator to start it.
 ### Getting Out
 1. go to main plaza and exit to win.
+# Walkthrough To Chapter Two
+### WIP
+1. WIP
