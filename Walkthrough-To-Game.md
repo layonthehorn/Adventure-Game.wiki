@@ -1,4 +1,4 @@
-# Walkthrough To Game   
+# Walkthrough To Chapter One      
 Note: This will not cover any of the small things that are just for fun. This is only for how to beat the game as quickly as possible.
 
 ### Getting out of the bunker
